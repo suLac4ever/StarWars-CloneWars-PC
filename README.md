@@ -207,6 +207,7 @@ time, `CW_RECOVERED=0` in the environment runs the translated code instead, and
 
 ## Credits
 
+- **GTTeancum** original creator of this recomp port
 - **Shaymin**: the recovered original source in `src/game/`, from their
   matching decompilation of the GameCube version, and the analysis behind it
   (function names, source file layout, data layouts).
